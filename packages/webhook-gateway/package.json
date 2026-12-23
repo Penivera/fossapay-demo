@@ -12,11 +12,11 @@
   },
   "dependencies": {
     "@fossapay/client": "*",
-    "ioredis": "^6.1.0",
-    "tsx": "^4.23.15"
+    "ioredis": "^6.2.0",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "typescript": "^5.7.0",
     "vitest": "^5.1.2"
   }
